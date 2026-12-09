@@ -2623,6 +2623,14 @@
                     <sv:value>max-e:components/content_elements/reboot/events</sv:value>
                   </sv:property>
                 </sv:node>
+                <sv:node sv:name="event_overview">
+                  <sv:property sv:name="jcr:primaryType" sv:type="Name">
+                    <sv:value>mgnl:contentNode</sv:value>
+                  </sv:property>
+                  <sv:property sv:name="id" sv:type="String">
+                    <sv:value>max-e:components/content_elements/reboot/event_overview</sv:value>
+                  </sv:property>
+                </sv:node>
                 <sv:node sv:name="releases">
                   <sv:property sv:name="jcr:primaryType" sv:type="Name">
                     <sv:value>mgnl:contentNode</sv:value>
@@ -4014,6 +4022,23 @@
           </sv:property>
           <sv:property sv:name="dialog" sv:type="String">
             <sv:value>max-e:content_elements/reboot/events</sv:value>
+          </sv:property>
+          <sv:property sv:name="renderType" sv:type="String">
+            <sv:value>sinicum</sv:value>
+          </sv:property>
+        </sv:node>
+        <sv:node sv:name="event_overview">
+          <sv:property sv:name="jcr:primaryType" sv:type="Name">
+            <sv:value>mgnl:contentNode</sv:value>
+          </sv:property>
+          <sv:property sv:name="title" sv:type="String">
+            <sv:value>Terminübersicht (reboot)</sv:value>
+          </sv:property>
+          <sv:property sv:name="description" sv:type="String">
+            <sv:value>Terminübersicht (reboot)</sv:value>
+          </sv:property>
+          <sv:property sv:name="dialog" sv:type="String">
+            <sv:value>max-e:content_elements/reboot/event_overview</sv:value>
           </sv:property>
           <sv:property sv:name="renderType" sv:type="String">
             <sv:value>sinicum</sv:value>
