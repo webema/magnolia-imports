@@ -16517,7 +16517,7 @@
                     <sv:value>info.magnolia.ui.form.field.definition.SelectFieldDefinition</sv:value>
                   </sv:property>
                   <sv:property sv:name="label" sv:type="String">
-                    <sv:value>Anzahl in der kompakten Liste</sv:value>
+                    <sv:value>Anzahl</sv:value>
                   </sv:property>
                   <sv:property sv:name="sortOptions" sv:type="String">
                     <sv:value>false</sv:value>
@@ -16531,10 +16531,21 @@
                         <sv:value>mgnl:contentNode</sv:value>
                       </sv:property>
                       <sv:property sv:name="label" sv:type="String">
-                        <sv:value>3</sv:value>
+                        <sv:value>3 (Liste)</sv:value>
                       </sv:property>
                       <sv:property sv:name="value" sv:type="String">
                         <sv:value>3</sv:value>
+                      </sv:property>
+                    </sv:node>
+                    <sv:node sv:name="4">
+                      <sv:property sv:name="jcr:primaryType" sv:type="Name">
+                        <sv:value>mgnl:contentNode</sv:value>
+                      </sv:property>
+                      <sv:property sv:name="label" sv:type="String">
+                        <sv:value>4 (Teaser)</sv:value>
+                      </sv:property>
+                      <sv:property sv:name="value" sv:type="String">
+                        <sv:value>4</sv:value>
                       </sv:property>
                     </sv:node>
                     <sv:node sv:name="6">
@@ -16542,7 +16553,7 @@
                         <sv:value>mgnl:contentNode</sv:value>
                       </sv:property>
                       <sv:property sv:name="label" sv:type="String">
-                        <sv:value>6</sv:value>
+                        <sv:value>6 (Liste)</sv:value>
                       </sv:property>
                       <sv:property sv:name="value" sv:type="String">
                         <sv:value>6</sv:value>
@@ -16551,12 +16562,23 @@
                         <sv:value>true</sv:value>
                       </sv:property>
                     </sv:node>
+                    <sv:node sv:name="8">
+                      <sv:property sv:name="jcr:primaryType" sv:type="Name">
+                        <sv:value>mgnl:contentNode</sv:value>
+                      </sv:property>
+                      <sv:property sv:name="label" sv:type="String">
+                        <sv:value>8 (Teaser)</sv:value>
+                      </sv:property>
+                      <sv:property sv:name="value" sv:type="String">
+                        <sv:value>8</sv:value>
+                      </sv:property>
+                    </sv:node>
                     <sv:node sv:name="9">
                       <sv:property sv:name="jcr:primaryType" sv:type="Name">
                         <sv:value>mgnl:contentNode</sv:value>
                       </sv:property>
                       <sv:property sv:name="label" sv:type="String">
-                        <sv:value>9</sv:value>
+                        <sv:value>9 (Liste)</sv:value>
                       </sv:property>
                       <sv:property sv:name="value" sv:type="String">
                         <sv:value>9</sv:value>
@@ -16567,7 +16589,7 @@
                         <sv:value>mgnl:contentNode</sv:value>
                       </sv:property>
                       <sv:property sv:name="label" sv:type="String">
-                        <sv:value>12</sv:value>
+                        <sv:value>12 (Liste und Teaser)</sv:value>
                       </sv:property>
                       <sv:property sv:name="value" sv:type="String">
                         <sv:value>12</sv:value>
